@@ -1,0 +1,87 @@
+wh weighted calibration, paid gap, daily bias range, median adjacent correlation
+mid 0.00671 nan -0.027758 0.049493 0.577294
+bid 0.011887 nan -0.023275 0.0547 0.577852
+ask 0.001474 nan -0.033105 0.044471 0.576774
+touch -0.002757 nan -0.037425 0.024909 nan
+fill -0.021448 -0.005539 -0.056151 0.009346 nan
+tight_touch -0.001097 nan -0.035519 0.033258 nan
+tight_fill -0.017009 -0.004144 -0.051264 0.018625 nan
+positive cents [95]
+positive counts gross net fast current metadata shares 9 1 1 3 8 1
+triggered, positive, positive with <30 fills, positive with Holm sign, same positive days majority, also positive lower day limit, also zero loss 499 136 13 15 15 3 3
+              fills  positive_days  negative_days  day_netL  net_event
+lo_sec cents                                                          
+210    99      40.0           26.0            0.0  0.000132   0.000201
+240    95      50.0           34.0            0.0  0.000778   0.001020
+       97      26.0           17.0            0.0  0.000191   0.000318
+mid cents, events, losses, payment, avg_price [(50, 3211, 1582, np.float64(0.50732), np.float64(nan)), (75, 1705, 386, np.float64(0.77361), np.float64(nan)), (90, 1570, 134, np.float64(0.91465), np.float64(nan)), (95, 2221, 80, np.float64(0.96398), np.float64(nan)), (98, 3984, 33, np.float64(0.99172), np.float64(nan)), (99, 271, 0, np.float64(1.0), np.float64(nan))]
+ask cents, events, losses, payment, avg_price [(50, 61, 33, np.float64(0.45902), np.float64(nan)), (75, 1914, 464, np.float64(0.75758), np.float64(nan)), (90, 1746, 176, np.float64(0.8992), np.float64(nan)), (95, 2291, 87, np.float64(0.96203), np.float64(nan)), (98, 2808, 49, np.float64(0.98255), np.float64(nan)), (99, 4068, 32, np.float64(0.99213), np.float64(nan))]
+touch cents, events, losses, payment, avg_price [(50, 11200, 5619, np.float64(0.4983), np.float64(0.48445)), (75, 10675, 2654, np.float64(0.75138), np.float64(0.73202)), (90, 10196, 1005, np.float64(0.90143), np.float64(0.8839)), (95, 10727, 543, np.float64(0.94938), np.float64(0.93869)), (98, 10607, 259, np.float64(0.97558), np.float64(0.97143)), (99, 10922, 197, np.float64(0.98196), np.float64(0.98283))]
+fill cents, events, losses, payment, avg_price [(50, 7370, 3858, np.float64(0.47653), np.float64(0.48445)), (75, 6219, 1665, np.float64(0.73227), np.float64(0.73202)), (90, 5454, 623, np.float64(0.88577), np.float64(0.8839)), (95, 7048, 392, np.float64(0.94438), np.float64(0.93869)), (98, 7665, 215, np.float64(0.97195), np.float64(0.97143)), (99, 8648, 164, np.float64(0.98104), np.float64(0.98283))]
+estrada weighted calibration, paid gap, daily bias range, median adjacent correlation
+mid 0.002005 nan -0.041382 0.043946 0.536752
+bid 0.008608 nan -0.035559 0.04929 0.539527
+ask -0.003931 nan -0.047206 0.038181 0.536926
+touch -0.004487 nan -0.033101 0.038455 nan
+fill -0.028152 -0.00936 -0.065952 0.021464 nan
+tight_touch -0.001607 nan -0.032025 0.044174 nan
+tight_fill -0.018483 -0.005134 -0.051631 0.032342 nan
+positive cents [88, 93, 95]
+positive counts gross net fast current metadata shares 12 3 4 4 4 3
+triggered, positive, positive with <30 fills, positive with Holm sign, same positive days majority, also positive lower day limit, also zero loss 494 156 51 0 0 0 0
+mid cents, events, losses, payment, avg_price [(50, 484, 256, np.float64(0.47107), np.float64(nan)), (75, 456, 120, np.float64(0.73684), np.float64(nan)), (90, 448, 33, np.float64(0.92634), np.float64(nan)), (95, 578, 19, np.float64(0.96713), np.float64(nan)), (98, 1085, 16, np.float64(0.98525), np.float64(nan)), (99, 246, 0, np.float64(1.0), np.float64(nan))]
+ask cents, events, losses, payment, avg_price [(50, 1, 1, np.float64(0.0), np.float64(nan)), (75, 448, 120, np.float64(0.73214), np.float64(nan)), (90, 471, 43, np.float64(0.9087), np.float64(nan)), (95, 601, 30, np.float64(0.95008), np.float64(nan)), (98, 764, 10, np.float64(0.98691), np.float64(nan)), (99, 1207, 16, np.float64(0.98674), np.float64(nan))]
+touch cents, events, losses, payment, avg_price [(50, 3226, 1649, np.float64(0.48884), np.float64(0.47538)), (75, 3586, 928, np.float64(0.74122), np.float64(0.72921)), (90, 3429, 328, np.float64(0.90435), np.float64(0.88454)), (95, 3497, 154, np.float64(0.95596), np.float64(0.94077)), (98, 3896, 86, np.float64(0.97793), np.float64(0.97478)), (99, 4120, 65, np.float64(0.98422), np.float64(0.98712))]
+fill cents, events, losses, payment, avg_price [(50, 1802, 965, np.float64(0.46448), np.float64(0.47538)), (75, 1843, 530, np.float64(0.71243), np.float64(0.72921)), (90, 1825, 206, np.float64(0.88712), np.float64(0.88454)), (95, 1866, 101, np.float64(0.94587), np.float64(0.94077)), (98, 2115, 60, np.float64(0.97163), np.float64(0.97478)), (99, 2910, 53, np.float64(0.98179), np.float64(0.98712))]
+q12 weighted calibration, paid gap, daily bias range, median adjacent correlation
+mid -0.005547 nan -0.00807 -0.00807 0.512037
+bid 7.7e-05 nan -0.00307 -0.00307 0.512078
+ask -0.01085 nan -0.01307 -0.01307 0.511994
+touch -0.005917 nan -0.005917 -0.005917 nan
+fill -0.025157 -0.006203 -0.025157 -0.025157 nan
+tight_touch -0.004294 nan -0.004294 -0.004294 nan
+tight_fill -0.022223 -0.004238 -0.022223 -0.022223 nan
+positive cents [51, 57, 60, 61, 62, 64, 66, 83, 84, 87, 88, 96, 97, 99]
+positive counts gross net fast current metadata shares 23 14 12 16 21 14
+triggered, positive, positive with <30 fills, positive with Holm sign, same positive days majority, also positive lower day limit, also zero loss 443 193 174 0 0 0 0
+q188 weighted calibration, paid gap, daily bias range, median adjacent correlation
+mid -0.010346 nan 0.001877 0.001877 0.701862
+bid -0.005383 nan 0.006755 0.006755 0.701862
+ask -0.015309 nan -0.003 -0.003 0.701862
+touch -0.019849 nan -0.019849 -0.019849 nan
+fill -0.034571 -0.023286 -0.034571 -0.034571 nan
+tight_touch -0.022061 nan -0.022061 -0.022061 nan
+tight_fill -0.03708 -0.025949 -0.03708 -0.03708 nan
+positive cents [50, 52, 61, 66, 68, 69, 70, 71, 72, 74, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 89, 92, 93, 94, 95, 96, 97, 98]
+positive counts gross net fast current metadata shares 29 28 23 29 29 28
+triggered, positive, positive with <30 fills, positive with Holm sign, same positive days majority, also positive lower day limit, also zero loss 258 130 130 0 0 0 0
+pred weighted calibration, paid gap, daily bias range, median adjacent correlation
+mid -0.004591 nan -0.005723 -0.005723 0.558208
+bid 0.001202 nan -0.000291 -0.000291 0.558048
+ask -0.009639 nan -0.01077 -0.01077 0.558368
+touch -0.012566 nan -0.012566 -0.012566 nan
+fill -0.035828 -0.016291 -0.035828 -0.035828 nan
+tight_touch -0.012702 nan -0.012702 -0.012702 nan
+tight_fill -0.035072 -0.016133 -0.035072 -0.035072 nan
+positive cents [51, 53, 60, 69, 76, 77, 78, 79, 81, 82, 84, 89, 90]
+positive counts gross net fast current metadata shares 14 13 13 - 13 13
+triggered, positive, positive with <30 fills, positive with Holm sign, same positive days majority, also positive lower day limit, also zero loss 475 192 177 0 0 0 0
+old weighted calibration, paid gap, daily bias range, median adjacent correlation
+mid 0.006744 nan -0.02126 0.028483 0.588185
+bid 0.011741 nan -0.015665 0.033708 0.589067
+ask 0.00168 nan -0.026415 0.023259 0.587797
+touch -0.001224 nan -0.0392 0.019267 nan
+fill -0.020398 -0.004238 -0.060297 0.007843 nan
+tight_touch -0.00049 nan -0.039566 0.018133 nan
+tight_fill -0.016358 -0.002326 -0.058609 0.009603 nan
+positive cents [94]
+positive counts gross net fast current metadata shares 13 1 0 2 12 1
+triggered, positive, positive with <30 fills, positive with Holm sign, same positive days majority, also positive lower day limit, also zero loss 494 177 48 0 0 0 0
+mid common n>=30, bias correlation, same sign 320 0.02689 0.54062
+bid common n>=30, bias correlation, same sign 322 0.02815 0.58075
+ask common n>=30, bias correlation, same sign 318 0.02738 0.49371
+touch common n>=30, bias correlation, same sign 418 0.15891 0.55502
+common fills>=30, positive spring, positive winter, both 377 97 102 32
+fill common n>=30, bias correlation, same sign 377 0.28627 0.73475
+tight_touch common n>=30, bias correlation, same sign 391 0.12625 0.54731
+tight_fill common n>=30, bias correlation, same sign 325 0.17924 0.63077
